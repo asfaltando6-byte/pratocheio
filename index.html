@@ -50,6 +50,87 @@
 .dish-gallery figcaption small{color:#107435;font-size:12px;font-weight:700;margin:0}
 .bonus .bonus-photo{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;border-radius:12px;margin-bottom:17px}
 @media(max-width:850px){.recipe-categories .list{display:block;margin-bottom:18px}.recipe-categories .list>div+div{border-top:1px solid #ddd}.dish-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.dish-gallery figcaption{font-size:13px;padding:10px;gap:6px}.dish-gallery figcaption small{font-size:11px}}
+
+/* Refinamentos de responsividade */
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-top:14px}
+body{min-width:0}
+main{overflow-x:clip}
+.wrap,.hero>*,.split>*,.recipe-categories,.dish-gallery,.cards,.row,.rail,.visual,.offer>div{min-width:0}
+.wrap{width:100%}
+.kit{max-width:100%;width:100%;margin-left:0}
+.cta{max-width:100%;min-height:56px;white-space:normal;text-wrap:balance}
+.dish-gallery .dish img{aspect-ratio:1/1}
+.dish-gallery figcaption b{overflow-wrap:break-word}
+.dish-gallery .dish{min-width:0}
+.dish-gallery .dish img,.bonus .bonus-photo{background:#f1f1eb}
+.gallery-note{margin:12px auto 0;text-align:center;font-size:12px;color:#666;line-height:1.45}
+.rail{width:100%}
+details summary{min-height:44px;align-items:center}
+details summary:after{flex:0 0 auto}
+@media (max-width:960px) and (min-width:631px){
+ .dish-gallery{grid-template-columns:repeat(3,minmax(0,1fr))}
+}
+@media (max-width:850px){
+ section{padding:45px clamp(16px,4.2vw,30px)}
+ section:first-child{padding:20px clamp(16px,4.2vw,30px) 32px}
+ .hero,.split{width:100%;max-width:600px}
+ .hero .intro{width:100%;align-self:auto}
+ .hero h1{font-size:clamp(29px,5.2vw,40px);line-height:1.13;letter-spacing:-.035em}
+ .hero .intro p{font-size:16px;line-height:1.45;margin:14px auto 16px}
+ .hero .brand{font-size:23px;margin-bottom:12px}
+ .hero .kit{width:100%;max-width:500px;margin:0 auto}
+ .hero .action{margin-top:12px;align-self:center}
+ .hero .cta,.offer .cta{font-size:clamp(14px,3.6vw,17px);padding:14px 12px;min-height:58px}
+ .hero .action small,.offer small{font-size:12px;line-height:1.5}
+ h2{font-size:clamp(26px,5.6vw,35px);line-height:1.18;margin-bottom:18px}
+ h3{font-size:clamp(18px,4.2vw,21px)}
+ .center p,article p,.list p{line-height:1.55}
+ .cards{gap:13px;margin-top:24px}
+ .cards>article{padding:18px;border-radius:15px}
+ .recipe-categories .list>div{padding:13px 0}
+ .bonus .bonus-photo{aspect-ratio:3/2}
+ .bonus strong{margin-bottom:10px;font-size:12px;max-width:100%}
+ .row{margin-top:25px}
+ .bar h3{font-size:18px}
+ .rail{padding:12px 0}
+ .offer{padding:20px 15px;border-radius:21px}
+ .offer>div{width:100%}
+ .offer .visual img{width:100%;max-width:440px}
+ .offer li{font-size:15px;padding-block:7px;line-height:1.45}
+ .offer .price{font-size:clamp(42px,11vw,51px)}
+ .offer .visual b{font-size:23px}
+ .guarantee{padding:20px 16px;margin-bottom:36px;gap:12px}
+ .faq details{padding:10px 15px}
+ .faq details summary{font-size:15px;line-height:1.4;gap:8px}
+ .faq details p{margin:6px 0 10px;font-size:15px}
+ footer{padding:26px 16px;font-size:13px}
+ footer small{font-size:12px}
+}
+@media (min-width:631px) and (max-width:850px){
+ .cards{grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media (max-width:630px){
+ section{padding-block:40px}
+ section:first-child{padding-block:18px 30px}
+ .hero h1{font-size:clamp(24px,6.55vw,36px);line-height:1.14;letter-spacing:-.033em}
+ .hero .intro p{font-size:15px;line-height:1.44}
+ .hero .kit{max-width:450px}
+ .cards{grid-template-columns:minmax(0,1fr)}
+ .dish-gallery{grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+ .dish-gallery figcaption{font-size:13px;line-height:1.35;padding:10px}
+ .dish-gallery figcaption small{font-size:11.5px}
+ .samples .recipe{border-radius:12px}
+}
+@media(max-width:360px){
+ section{padding-inline:12px}
+ section:first-child{padding-inline:12px}
+ .hero h1{font-size:24px}
+ .dish-gallery{gap:8px}
+ .dish-gallery figcaption{padding:9px 8px;font-size:12.5px}
+ .dish-gallery figcaption small{font-size:11px}
+ .offer .cta,.hero .cta{font-size:13px}
+}
+
 </style>
 <script>
 !function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version="2.0";n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,"script","https://connect.facebook.net/en_US/fbevents.js");
@@ -66,7 +147,7 @@ fbq("init","1246776460714960");fbq("track","PageView");
 <section><div class="wrap"><h2>O segredo de um prato farto está <span>no volume</span></h2><div class="center"><p>Já terminou de comer uma porção pequena pensando no que ia beliscar depois?</p><p>No Prato Cheio, a ideia é combinar os alimentos que você adora com ingredientes que dão volume à receita. Experimente juntar abobrinha em tiras ao macarrão e envolver tudo no molho cremoso.</p></div>
 <div class="cards"><article><h3>🍽️ Mais volume no prato</h3><p>Use legumes ricos em água e fibras para preparar porções generosas e variar a textura de cada garfada.</p></article><article><h3>🌙 Opções para a noite</h3><p>De um lanche quentinho a uma tigela de mousse, escolha uma receita para a ceia ou para quando bater vontade de doce.</p></article><article><h3>🛒 Ingredientes simples e baratos</h3><p>Ovos, aveia, legumes, frango, iogurte, gelatina zero e cacau. Você encontra tudo no mercado do bairro.</p></article><article><h3>📊 Calorias já calculadas</h3><p>Consulte as estimativas de calorias e proteínas por porção em cada uma das 100 receitas.</p></article></div></div></section>
 <section class="samples"><div class="wrap"><h2>Veja as <span>fichas por dentro</span></h2><p class="center">Confira 12 páginas reais do livro digital, com ilustrações dos pratos, ingredientes e preparo passo a passo.</p><div class="row"><div class="bar"><h3>Almoços e jantares</h3></div><div class="rail" aria-label="Almoços e jantares"><article class="recipe"><img src="amostras/pagina-004.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 4 do livro Prato Cheio: Frango com abobrinha dourada"></article><article class="recipe"><img src="amostras/pagina-005.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 5 do livro Prato Cheio: Creme de cabotiá com frango"></article><article class="recipe"><img src="amostras/pagina-008.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 8 do livro Prato Cheio: Espaguete com fitas de abobrinha"></article><article class="recipe"><img src="amostras/pagina-014.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 14 do livro Prato Cheio: Escondidinho de cabotiá e carne"></article><article class="recipe"><img src="amostras/pagina-024.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 24 do livro Prato Cheio: Macarrão com creme de couve-flor"></article><article class="recipe"><img src="amostras/pagina-026.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 26 do livro Prato Cheio: Frango cremoso com ervilhas"></article></div></div><div class="row"><div class="bar"><h3>Lanches e sobremesas</h3></div><div class="rail" aria-label="Lanches e sobremesas"><article class="recipe"><img src="amostras/pagina-048.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 48 do livro Prato Cheio: Panquecas de banana com morango"></article><article class="recipe"><img src="amostras/pagina-052.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 52 do livro Prato Cheio: Torradas de ricota e tomate"></article><article class="recipe"><img src="amostras/pagina-060.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 60 do livro Prato Cheio: Taça de manga e aveia tostada"></article><article class="recipe"><img src="amostras/pagina-078.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 78 do livro Prato Cheio: Creme gelado de morango"></article><article class="recipe"><img src="amostras/pagina-084.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 84 do livro Prato Cheio: Sorvete de banana e morango"></article><article class="recipe"><img src="amostras/pagina-105.webp" loading="lazy" decoding="async" fetchpriority="low" width="840" height="1188" alt="Página 105 do livro Prato Cheio: Bolinho de cacau e banana"></article></div></div></div></section>
-<section><div class="wrap"><h2>100 receitas em <span>3 categorias</span></h2><div class="recipe-categories"><div class="list"><div><h3>🍝 40 almoços e jantares</h3><p>Combine massas com fitas de legumes, prepare cremes de abóbora e monte saladas fartas com batata e ovo.</p></div><div><h3>🥪 30 lanches e cafés da manhã</h3><p>Omeletes recheadas, torradas com frango e mingaus com frutas para variar o cardápio.</p></div><div><h3>🍓 30 sobremesas</h3><p>Prepare cremes gelados, taças de frutas e doces de forno com poucos ingredientes.</p></div></div><div class="gallery dish-gallery"><figure class="dish"><img src="amostras/prato-004.webp" alt="Ilustração de Frango com abobrinha dourada" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Frango com abobrinha dourada</b><small>≈ 234 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-005.webp" alt="Ilustração de Creme de cabotiá com frango" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Creme de cabotiá com frango</b><small>≈ 265 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-008.webp" alt="Ilustração de Espaguete com fitas de abobrinha" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Espaguete com fitas de abobrinha</b><small>≈ 205 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-014.webp" alt="Ilustração de Escondidinho de cabotiá e carne" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Escondidinho de cabotiá e carne</b><small>≈ 292 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-024.webp" alt="Ilustração de Macarrão com creme de couve-flor" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Macarrão com creme de couve-flor</b><small>≈ 268 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-026.webp" alt="Ilustração de Frango cremoso com ervilhas" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Frango cremoso com ervilhas</b><small>≈ 260 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-048.webp" alt="Ilustração de Panquecas de banana com morango" loading="lazy" decoding="async" width="456" height="333"><figcaption><b>Panquecas de banana com morango</b><small>≈ 283 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-052.webp" alt="Ilustração de Torradas de ricota e tomate" loading="lazy" decoding="async" width="456" height="333"><figcaption><b>Torradas de ricota e tomate</b><small>≈ 280 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-060.webp" alt="Ilustração de Taça de manga e aveia tostada" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Taça de manga e aveia tostada</b><small>≈ 236 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-078.webp" alt="Ilustração de Creme gelado de morango" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Creme gelado de morango</b><small>≈ 128 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-084.webp" alt="Ilustração de Sorvete de banana e morango" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Sorvete de banana e morango</b><small>≈ 157 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/prato-105.webp" alt="Ilustração de Bolinho de cacau e banana" loading="lazy" decoding="async" width="456" height="352"><figcaption><b>Bolinho de cacau e banana</b><small>≈ 264 kcal por porção</small></figcaption></figure></div></div></div></section>
+<section><div class="wrap"><h2>100 receitas em <span>3 categorias</span></h2><div class="recipe-categories"><div class="list"><div><h3>🍝 40 almoços e jantares</h3><p>Combine massas com fitas de legumes, prepare cremes de abóbora e monte saladas fartas com batata e ovo.</p></div><div><h3>🥪 30 lanches e cafés da manhã</h3><p>Omeletes recheadas, torradas com frango e mingaus com frutas para variar o cardápio.</p></div><div><h3>🍓 30 sobremesas</h3><p>Prepare cremes gelados, taças de frutas e doces de forno com poucos ingredientes.</p></div></div><div class="gallery dish-gallery"><figure class="dish"><img src="amostras/foto-004.webp" alt="Imagem representativa de Frango com abobrinha dourada" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Frango com abobrinha dourada</b><small>≈ 234 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-005.webp" alt="Imagem representativa de Creme de cabotiá com frango" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Creme de cabotiá com frango</b><small>≈ 265 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-008.webp" alt="Imagem representativa de Espaguete com fitas de abobrinha" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Espaguete com fitas de abobrinha</b><small>≈ 205 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-014.webp" alt="Imagem representativa de Escondidinho de cabotiá e carne" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Escondidinho de cabotiá e carne</b><small>≈ 292 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-024.webp" alt="Imagem representativa de Macarrão com creme de couve-flor" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Macarrão com creme de couve-flor</b><small>≈ 268 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-026.webp" alt="Imagem representativa de Frango cremoso com ervilhas" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Frango cremoso com ervilhas</b><small>≈ 260 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-048.webp" alt="Imagem representativa de Panquecas de banana com morango" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Panquecas de banana com morango</b><small>≈ 283 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-052.webp" alt="Imagem representativa de Torradas de ricota e tomate" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Torradas de ricota e tomate</b><small>≈ 280 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-060.webp" alt="Imagem representativa de Taça de manga e aveia tostada" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Taça de manga e aveia tostada</b><small>≈ 236 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-078.webp" alt="Imagem representativa de Creme gelado de morango" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Creme gelado de morango</b><small>≈ 128 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-084.webp" alt="Imagem representativa de Sorvete de banana e morango" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Sorvete de banana e morango</b><small>≈ 157 kcal por porção</small></figcaption></figure><figure class="dish"><img src="amostras/foto-105.webp" alt="Imagem representativa de Bolinho de cacau e banana" loading="lazy" decoding="async" width="512" height="512"><figcaption><b>Bolinho de cacau e banana</b><small>≈ 264 kcal por porção</small></figcaption></figure></div><p class="gallery-note">Imagens representativas dos pratos.</p></div></div></section>
 <section><div class="wrap"><h2>Leve também <span>4 bônus</span> grátis hoje</h2><div class="cards bonus"><article><img class="bonus-photo" src="amostras/bonus-1.webp" alt="Ingredientes para combinar e variar pratos" loading="lazy" decoding="async" width="627" height="627"><strong>🎁 BÔNUS 1 · GRÁTIS HOJE</strong><h3>Tabela de Multiplicação de Alimentos</h3><p>Veja como combinar arroz, massas e carnes com legumes para fazer a receita render mais e manter o prato leve.</p></article><article><img class="bonus-photo" src="amostras/bonus-2.webp" alt="Seleção de molhos e caldas caseiras" loading="lazy" decoding="async" width="627" height="627"><strong>🎁 BÔNUS 2 · GRÁTIS HOJE</strong><h3>15 Molhos e Caldas de Baixa Caloria</h3><p>Prepare molho branco, creme de queijo, calda de chocolate e coberturas doces para variar o sabor dos seus pratos.</p></article><article><img class="bonus-photo" src="amostras/bonus-3.webp" alt="Planejamento de refeições da semana" loading="lazy" decoding="async" width="627" height="627"><strong>🎁 BÔNUS 3 · GRÁTIS HOJE</strong><h3>Planejador semanal de refeições</h3><p>Distribua as receitas de segunda a domingo e marque o que dá para adiantar na véspera.</p></article><article><img class="bonus-photo" src="amostras/bonus-4.webp" alt="Lista de compras e ingredientes de supermercado" loading="lazy" decoding="async" width="627" height="627"><strong>🎁 BÔNUS 4 · GRÁTIS HOJE</strong><h3>Lista de compras por setor</h3><p>Organize as quantidades por seção do mercado e confira o que já tem em casa antes de sair.</p></article></div></div></section>
 <section id="depoimentos" hidden aria-labelledby="depoimentos-titulo"><div class="reviews-head"><h2 id="depoimentos-titulo">Veja o que <span>os clientes dizem</span></h2><p>Confira as experiências de quem já recebeu o Prato Cheio.</p></div><div class="review-window" aria-label="Depoimentos dos clientes" tabindex="0"><div class="review-track"></div></div></section>
 <section id="oferta"><div class="wrap split offer"><div class="visual"><strong>COLEÇÃO COMPLETA EM PDF</strong><img src="kit.webp" srcset="kit-480.webp 480w, kit-720.webp 720w, kit.webp 1350w" sizes="(max-width: 850px) 92vw, 48vw" decoding="async" width="1350" height="760" loading="lazy" alt="Prato Cheio com 100 fichas de receitas ilustradas"><b>100 receitas + 4 bônus</b><p>Consulte no celular, tablet ou computador e imprima suas favoritas.</p></div><div><h2>Tudo o que você recebe</h2>
